@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Random Fact Joke Generator</title>
     <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
-    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <style>
         body {
             font-family: 'Roboto', sans-serif;
@@ -59,7 +59,7 @@
 <script>
     function typeWriter(text, elementId, callback, i=0, interval=50) {
         if (i < text.length) {
-            document.getElementById(elementId).innerHTML += text.charAt(i);
+            document.getElementById(elementId).textContent += text.charAt(i);
 			i++;
             setTimeout(() => typeWriter(text, elementId, callback, i, interval), interval);
         } else if (callback) {
